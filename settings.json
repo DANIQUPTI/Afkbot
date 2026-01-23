@@ -1,8 +1,8 @@
 {
   "bot-account": {
     "username": "AFKBot", 
-    "password": "",
-    "type": "offline"
+    "password": "tas",
+    "type": "Online"
   },
 
   "server": {
